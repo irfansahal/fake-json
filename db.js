@@ -1,7 +1,8 @@
 const posts = require("./database/posts.json");
-const users = require("./database/users.json");
+const users = require("./database/contects.json");
 
 module.exports = {
   posts,
   users,
 };
+
