@@ -3,6 +3,7 @@ const users = require("./database/contects.json");
 
 module.exports = {
   posts,
-  users,
+  contects,
 };
+
 
